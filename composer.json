@@ -53,7 +53,8 @@
             "allowed-packages": [
                 "pantheon-systems/drupal-integrations",
                 "thinkshout/robo-drupal",
-                "thinkshout/drupal-integrations"
+                "thinkshout/drupal-integrations",
+                "wri/wri_sites"
             ],
             "file-mapping": {
                 "[project-root]/.editorconfig": false,
@@ -104,10 +105,8 @@
         ],
         "unit-test": "echo 'No unit test step defined.'",
         "compile-code": [
-            ": $(npm install --prefix web/profiles/contrib/wri_sites/themes/custom/ts_wrin)",
-            ": $(npm run build --prefix web/profiles/contrib/wri_sites/themes/custom/ts_wrin)",
-            "rm -fr web/libraries/ts_wrin",
-            "cp -r web/profiles/contrib/wri_sites/themes/custom/ts_wrin/dist web/libraries/ts_wrin"
+            "npm install --prefix web/profiles/contrib/wri_sites/themes/custom/ts_wrin",
+            "npm run build --prefix web/profiles/contrib/wri_sites/themes/custom/ts_wrin"
         ],
         "pre-update-cmd": ["DrupalComposerManaged\\ComposerScripts::preUpdate"],
         "post-update-cmd": ["DrupalComposerManaged\\ComposerScripts::postUpdate"]
