@@ -32,7 +32,6 @@
         "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
         "drupal/coder": "^8.3",
         "drupal/config_suite": "^2.0",
-        "drupal/devel": "^5.1",
         "drupal/field_tools": "^1.0@alpha",
         "drupal/stage_file_proxy": "^3.1",
         "mglaman/drupal-check": "^1.4",
@@ -73,7 +72,6 @@
             "web/core": ["type:drupal-core"],
             "web/libraries/{$name}": [
                 "type:drupal-library",
-                "type:library",
                 "type:npm-asset"
             ],
             "web/modules/contrib/{$name}": ["type:drupal-module"],
@@ -125,7 +123,7 @@
             "drupal/console-extend-plugin": false,
             "drupal/core-composer-scaffold": true,
             "mglaman/composer-drupal-lenient": true,
-            "oomphinc/composer-installers-extender": true,
+            "mnsami/composer-custom-directory-installer": true,
             "php-http/discovery": true,
             "phpstan/extension-installer": true,
             "rvtraveller/qs-composer-installer": true,
