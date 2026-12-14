@@ -24,7 +24,6 @@
         "mglaman/composer-drupal-lenient": "^1.0",
         "pantheon-systems/drupal-integrations": "^11.1",
         "pantheon-systems/quicksilver-pushback": "^2.1",
-        "rvtraveller/qs-composer-installer": "^1.2",
         "wri/wri_sites": "^11.0",
         "zaporylie/composer-drupal-optimizations": "^1.2"
     },
@@ -125,7 +124,6 @@
             "mnsami/composer-custom-directory-installer": true,
             "php-http/discovery": true,
             "phpstan/extension-installer": true,
-            "rvtraveller/qs-composer-installer": true,
             "symfony/runtime": true,
             "tbachert/spi": true,
             "zaporylie/composer-drupal-optimizations": true

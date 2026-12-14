@@ -176,3 +176,4 @@ Thumbs.db
 node_modules
 .next
 .ci/test/visual-regression/backstop_data
+/core-module-update.sh
